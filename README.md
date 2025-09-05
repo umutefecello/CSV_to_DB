@@ -1,5 +1,7 @@
 This Python script allows you to convert one or more .csv files in your current working directory into structured SQLite database tables.
 
+For current release/version of program see tag page!
+
 What it does:
 
 	This project converts .csv data files into SQLite database tables. Its purpose is to create a structured
